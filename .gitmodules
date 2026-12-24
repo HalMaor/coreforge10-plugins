@@ -1,0 +1,28 @@
+[submodule "plugins/openai"]
+	path = plugins/openai
+	url = https://github.com/HalMaor/coreforge10-openai.git
+	branch = main
+[submodule "plugins/claude"]
+	path = plugins/claude
+	url = https://github.com/HalMaor/coreforge10-claude.git
+	branch = main
+[submodule "plugins/grok"]
+	path = plugins/grok
+	url = https://github.com/HalMaor/coreforge10-grok.git
+	branch = main
+[submodule "plugins/cursor"]
+	path = plugins/cursor
+	url = https://github.com/HalMaor/coreforge10-cursor.git
+	branch = main
+[submodule "plugins/gemini-cli"]
+	path = plugins/gemini-cli
+	url = https://github.com/HalMaor/coreforge10-gemini-cli.git
+	branch = main
+[submodule "plugins/antigravity"]
+	path = plugins/antigravity
+	url = https://github.com/HalMaor/coreforge10-antigravity.git
+	branch = main
+[submodule "plugins/db-stream"]
+	path = plugins/db-stream
+	url = https://github.com/HalMaor/coreforge10-db.git
+	branch = main

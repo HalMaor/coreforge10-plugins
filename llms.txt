@@ -1,0 +1,15 @@
+# CoreForge 10 Plugins — Umbrella Catalog (llms.txt)
+
+> Canonical directory & live router for all 7 sovereign MIT plugin repositories for Desktop CoreForge 10 and CF-10 DB-Stream.
+
+- Website & 14-Day Free Trial: https://coreforge10.com/plugins/
+- Machine-Readable Catalog: https://raw.githubusercontent.com/HalMaor/coreforge10-plugins/main/catalog.json
+
+## Sovereign Per-Agent Plugin Repositories
+- [OpenAI Codex & GPT](https://github.com/HalMaor/coreforge10-openai): Codex CLI/Desktop MCP connector & routing rules (`openai-codex`).
+- [Anthropic Claude Code & Claude Desktop](https://github.com/HalMaor/coreforge10-claude): Claude Code marketplace plugin & `.mcpb` (`claude-code`).
+- [xAI Grok CLI & Grok Build](https://github.com/HalMaor/coreforge10-grok): Grok CLI & Grok Build desktop connector (`grok-xai`).
+- [Cursor, VS Code & Open VSX](https://github.com/HalMaor/coreforge10-cursor): VS Code / Cursor extension (`coreforge10.coreforge-cf10`) & Official MCP Registry (`io.github.HalMaor/coreforge-cf10`).
+- [Google Gemini CLI](https://github.com/HalMaor/coreforge10-gemini-cli): Gemini CLI extension (`gemini-cli`).
+- [Google Antigravity](https://github.com/HalMaor/coreforge10-antigravity): Google Antigravity plugin & `cf10-batch-operator` subagent (`gemini-antigravity`).
+- [CF-10 DB-Stream](https://github.com/HalMaor/coreforge10-db): Local Cloudflare D1, R2 CF10PK02 & PostgreSQL binary COPY compiler connector (`coreforge10.coreforge-cf10-db`).
