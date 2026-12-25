@@ -50,7 +50,8 @@
       "detect_paths": [
         "~/.claude"
       ],
-      "native_install_hint": "In Claude Code: /plugin marketplace add HalMaor/coreforge10-claude && /plugin install coreforge-cf10@coreforge10 (or download coreforge-cf10.mcpb for Claude Desktop)"
+      "native_install_hint": "In Claude Code: /plugin marketplace add HalMaor/coreforge10-claude && /plugin install coreforge-cf10@coreforge10 (or download coreforge-cf10.mcpb for Claude Desktop)",
+      "version": "0.6.0"
     },
     {
       "id": "grok",
