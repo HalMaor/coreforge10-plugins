@@ -3,8 +3,8 @@
   "umbrella_repo": "https://github.com/HalMaor/coreforge10-plugins",
   "website": "https://coreforge10.com/plugins/",
   "product_boundary": {
-    "desktop_engine": "CoreForge 10 Desktop (macOS Apple Silicon, Linux x86_64, Windows 10/11 x64) — local multi-core CPU SIMD + GPU compute, O(1) streaming data/log reduction, spatial & vector matrix joins, repo-scale AST/codebase audits, and SQLite/D1 compilation.",
-    "db_stream_compiler": "CF-10 DB-Stream (macOS Apple Silicon, Linux x86_64) — schema-checked local Cloudflare D1 Slim SQL, R2 CF10PK02 2-GET packs, and PostgreSQL binary COPY compiler (~60 MCP tokens).",
+    "desktop_engine": "CoreForge 10 Desktop (macOS Apple Silicon, Linux x86_64, Windows 10/11 x64) \u2014 local multi-core CPU SIMD + GPU compute, O(1) streaming data/log reduction, spatial & vector matrix joins, repo-scale AST/codebase audits, and SQLite/D1 compilation.",
+    "db_stream_compiler": "CF-10 DB-Stream (macOS Apple Silicon, Linux x86_64) \u2014 schema-checked local Cloudflare D1 Slim SQL, R2 CF10PK02 2-GET packs, and PostgreSQL binary COPY compiler (~60 MCP tokens).",
     "mobile_separation_note": "CoreForge 10 Light (iOS & Android standalone camera/receipt scanner & file shrinker) is a completely separate mobile product and never shares configuration or benchmarks with desktop plugins."
   },
   "cohabitation_rules": [
@@ -22,10 +22,17 @@
       "branch": "main",
       "submodule_path": "plugins/openai",
       "agent_client_id": "openai-codex",
-      "private_host_paths": ["~/.codex"],
-      "forbidden_shared_paths": ["~/.agents/skills/coreforge-cf10-openai"],
-      "detect_paths": ["~/.codex"],
-      "native_install_hint": "git clone https://github.com/HalMaor/coreforge10-openai.git && python3 coreforge10-openai/install.py --home ~"
+      "private_host_paths": [
+        "~/.codex"
+      ],
+      "forbidden_shared_paths": [
+        "~/.agents/skills/coreforge-cf10-openai"
+      ],
+      "detect_paths": [
+        "~/.codex"
+      ],
+      "native_install_hint": "git clone https://github.com/HalMaor/coreforge10-openai.git && python3 coreforge10-openai/install.py --home ~",
+      "version": "0.6.0"
     },
     {
       "id": "claude",
@@ -36,9 +43,13 @@
       "branch": "main",
       "submodule_path": "plugins/claude",
       "agent_client_id": "claude-code",
-      "private_host_paths": ["~/.claude/plugins"],
+      "private_host_paths": [
+        "~/.claude/plugins"
+      ],
       "forbidden_shared_paths": [],
-      "detect_paths": ["~/.claude"],
+      "detect_paths": [
+        "~/.claude"
+      ],
       "native_install_hint": "In Claude Code: /plugin marketplace add HalMaor/coreforge10-claude && /plugin install coreforge-cf10@coreforge10 (or download coreforge-cf10.mcpb for Claude Desktop)"
     },
     {
@@ -50,10 +61,15 @@
       "branch": "main",
       "submodule_path": "plugins/grok",
       "agent_client_id": "grok-xai",
-      "private_host_paths": ["~/.grok/installed-plugins"],
+      "private_host_paths": [
+        "~/.grok/installed-plugins"
+      ],
       "forbidden_shared_paths": [],
-      "detect_paths": ["~/.grok"],
-      "native_install_hint": "git clone https://github.com/HalMaor/coreforge10-grok.git && python3 coreforge10-grok/install.py"
+      "detect_paths": [
+        "~/.grok"
+      ],
+      "native_install_hint": "git clone https://github.com/HalMaor/coreforge10-grok.git && python3 coreforge10-grok/install.py",
+      "version": "0.6.0"
     },
     {
       "id": "cursor",
@@ -64,15 +80,22 @@
       "branch": "main",
       "submodule_path": "plugins/cursor",
       "agent_client_id": "cursor",
-      "private_host_paths": ["~/.cursor", "~/.vscode"],
+      "private_host_paths": [
+        "~/.cursor",
+        "~/.vscode"
+      ],
       "forbidden_shared_paths": [],
-      "detect_paths": ["~/.cursor", "~/.vscode"],
+      "detect_paths": [
+        "~/.cursor",
+        "~/.vscode"
+      ],
       "marketplace_ids": {
         "vscode": "coreforge10.coreforge-cf10",
         "openvsx": "coreforge10/coreforge-cf10",
         "mcp_registry": "io.github.HalMaor/coreforge-cf10"
       },
-      "native_install_hint": "Install coreforge10.coreforge-cf10 from VS Code Marketplace or Open VSX, or download coreforge-cf10.mcpb from https://github.com/HalMaor/coreforge10-cursor/releases/latest"
+      "native_install_hint": "Install coreforge10.coreforge-cf10 from VS Code Marketplace or Open VSX, or download coreforge-cf10.mcpb from https://github.com/HalMaor/coreforge10-cursor/releases/latest",
+      "version": "0.6.0"
     },
     {
       "id": "gemini-cli",
@@ -83,10 +106,16 @@
       "branch": "main",
       "submodule_path": "plugins/gemini-cli",
       "agent_client_id": "gemini-cli",
-      "private_host_paths": ["~/.gemini/extensions"],
+      "private_host_paths": [
+        "~/.gemini/extensions"
+      ],
       "forbidden_shared_paths": [],
-      "detect_paths": ["~/.gemini/extensions", "~/.gemini"],
-      "native_install_hint": "gemini extensions install https://github.com/HalMaor/coreforge10-gemini-cli"
+      "detect_paths": [
+        "~/.gemini/extensions",
+        "~/.gemini"
+      ],
+      "native_install_hint": "gemini extensions install https://github.com/HalMaor/coreforge10-gemini-cli",
+      "version": "0.6.0"
     },
     {
       "id": "antigravity",
@@ -97,10 +126,16 @@
       "branch": "main",
       "submodule_path": "plugins/antigravity",
       "agent_client_id": "gemini-antigravity",
-      "private_host_paths": ["~/.gemini/config/plugins/coreforge-cf10"],
+      "private_host_paths": [
+        "~/.gemini/config/plugins/coreforge-cf10"
+      ],
       "forbidden_shared_paths": [],
-      "detect_paths": ["~/.gemini/antigravity", "~/.gemini/config/plugins"],
-      "native_install_hint": "agy plugin install https://github.com/HalMaor/coreforge10-antigravity"
+      "detect_paths": [
+        "~/.gemini/antigravity",
+        "~/.gemini/config/plugins"
+      ],
+      "native_install_hint": "agy plugin install https://github.com/HalMaor/coreforge10-antigravity",
+      "version": "0.6.0"
     },
     {
       "id": "db-stream",
@@ -111,15 +146,21 @@
       "branch": "main",
       "submodule_path": "plugins/db-stream",
       "agent_client_id": "cf10-db-universal",
-      "private_host_paths": ["~/.coreforge-cf10-db"],
+      "private_host_paths": [
+        "~/.coreforge-cf10-db"
+      ],
       "forbidden_shared_paths": [],
-      "detect_paths": ["~/.coreforge-cf10-db", "~/.local/bin/cf10-db"],
+      "detect_paths": [
+        "~/.coreforge-cf10-db",
+        "~/.local/bin/cf10-db"
+      ],
       "marketplace_ids": {
         "vscode": "coreforge10.coreforge-cf10-db",
         "openvsx": "coreforge10/coreforge-cf10-db",
         "mcp_registry": "io.github.HalMaor/coreforge-cf10-db"
       },
-      "native_install_hint": "Install coreforge10.coreforge-cf10-db from VS Code Marketplace / Open VSX or clone https://github.com/HalMaor/coreforge10-db"
+      "native_install_hint": "Install coreforge10.coreforge-cf10-db from VS Code Marketplace / Open VSX or clone https://github.com/HalMaor/coreforge10-db",
+      "version": "1.0.2"
     }
   ]
 }
