@@ -11,14 +11,16 @@ This umbrella repository (`HalMaor/coreforge10-plugins`) indexes, verifies, and 
 
 | AI Platform / IDE | Sovereign GitHub Repository (Canonical Source) | Direct Native Install |
 |---|---|---|
-| **OpenAI Codex & GPT** | [HalMaor/coreforge10-openai](https://github.com/HalMaor/coreforge10-openai) | `git clone https://github.com/HalMaor/coreforge10-openai.git && python3 coreforge10-openai/install.py --home ~` |
+| **OpenAI Codex & GPT** | [HalMaor/coreforge10-openai](https://github.com/HalMaor/coreforge10-openai) | `git clone https://github.com/HalMaor/coreforge10-openai.git && python3 coreforge10-openai/install.py --home ~` *(or minimal `codex mcp add`: [CODEX-AND-JETBRAINS-MCP.md](https://github.com/HalMaor/coreforge10-openai/blob/main/CODEX-AND-JETBRAINS-MCP.md))* |
+| **JetBrains AI Assistant** *(IntelliJ, PyCharm, WebStorm, GoLand, Rider)* | [CODEX-AND-JETBRAINS-MCP.md](https://github.com/HalMaor/coreforge10-openai/blob/main/CODEX-AND-JETBRAINS-MCP.md) | Native JetBrains `stdio` MCP config pointing directly to installed `cf10-agent` (`0` custom Java plugin needed) |
 | **Anthropic Claude Code & Desktop** | [HalMaor/coreforge10-claude](https://github.com/HalMaor/coreforge10-claude) | `/plugin marketplace add HalMaor/coreforge10-claude` → `/plugin install coreforge-cf10@coreforge10` |
 | **xAI Grok CLI & Grok Build** | [HalMaor/coreforge10-grok](https://github.com/HalMaor/coreforge10-grok) | `git clone https://github.com/HalMaor/coreforge10-grok.git && python3 coreforge10-grok/install.py` |
 | **Cursor, VS Code & Open VSX** | [HalMaor/coreforge10-cursor](https://github.com/HalMaor/coreforge10-cursor) | VS Code / Open VSX: `coreforge10.coreforge-cf10` · MCP Registry: `io.github.HalMaor/coreforge-cf10` |
 | **Google Gemini CLI** | [HalMaor/coreforge10-gemini-cli](https://github.com/HalMaor/coreforge10-gemini-cli) | `gemini extensions install https://github.com/HalMaor/coreforge10-gemini-cli` |
 | **Google Antigravity** | [HalMaor/coreforge10-antigravity](https://github.com/HalMaor/coreforge10-antigravity) | `agy plugin install https://github.com/HalMaor/coreforge10-antigravity` |
-| **CF-10 DB-Stream** *(D1 / R2 / Postgres)* | [HalMaor/coreforge10-db](https://github.com/HalMaor/coreforge10-db) | VS Code / Open VSX: `coreforge10.coreforge-cf10-db` · MCP Registry: `io.github.HalMaor/coreforge-cf10-db` |
+| **CF-10 DB-Stream** *(D1 / R2 / Postgres + Drizzle/DuckDB Recipes)* | [HalMaor/coreforge10-db](https://github.com/HalMaor/coreforge10-db) | VS Code / Open VSX: `coreforge10.coreforge-cf10-db` · [D1 Verification & Drizzle/DuckDB Recipes](https://github.com/HalMaor/coreforge10-db/blob/main/docs/D1-IMPORT-VERIFICATION-AND-STAGING-RECIPES.md) |
 | **CodeForge 10** *(1–4 Model Consensus Studio & 10-Tool MCP)* | [HalMaor/codeforge10-mcp](https://github.com/HalMaor/codeforge10-mcp) | Open VSX: `coreforge10.codeforge10-mcp` · MCP Registry: `io.github.HalMaor/codeforge10-mcp` · [codeforge10.com](https://codeforge10.com/) |
+| **Windows Scoop & Ubuntu Snap Shelves** | [HalMaor/scoop-bucket](https://github.com/HalMaor/scoop-bucket) · [snapcraft.io/coreforge10](https://snapcraft.io/coreforge10) | Windows: `scoop bucket add coreforge10 https://github.com/HalMaor/scoop-bucket` · Linux: `sudo snap install coreforge10` & `cf10-db` |
 
 ---
 
